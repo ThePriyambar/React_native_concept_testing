@@ -69,6 +69,11 @@ useEffect(() => {
               {item.name}
             </Text>
 
+            <Text style={styles.name}>
+              {item.name}
+            </Text>
+
+
             <Text>{item.email}</Text>
              <Text>{item.email}</Text>
             <Text>{item.phone}</Text>
