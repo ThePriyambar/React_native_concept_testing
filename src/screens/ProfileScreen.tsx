@@ -55,6 +55,9 @@ useEffect(() => {
       <Text style={styles.heading}>
         Profile Screen
       </Text>
+          <Text style={styles.heading}>
+        Profile Screen
+      </Text>
       <FlatList
         data={users}
         keyExtractor={(item) => item.id.toString()}
