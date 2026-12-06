@@ -114,6 +114,11 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
+  container3: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
 
   heading: {
     fontSize: 25,
