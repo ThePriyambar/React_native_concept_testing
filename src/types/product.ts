@@ -5,6 +5,13 @@ export interface Review {
     reviewName: string;
     reviewEmail: string;
 }
+export interface Reviews {
+    rating: number;
+    comment : string;
+    date: string;
+    reviewName: string;
+    reviewEmail: string;
+}
 export interface Dimensions{
     width: number;
     height: number;
