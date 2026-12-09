@@ -10,6 +10,11 @@ export interface Dimensions{
     height: number;
     depth: number;
 }
+export interface Dimension{
+    width: number;
+    height: number;
+    depth: number;
+}
 export interface Product{
     id: number;
     title: string;
