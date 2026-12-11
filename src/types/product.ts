@@ -56,3 +56,9 @@ export interface ProductResponses{
     skip: number;
     limit: number;
 }
+export interface ProductResponsess{
+    products: Product[];
+    total: number;
+    skip: number;
+    limit: number;
+}
