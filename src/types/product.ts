@@ -5,13 +5,7 @@ export interface Review {
     reviewName: string;
     reviewEmail: string;
 }
-export interface Reviewsss {
-    rating: number;
-    comment : string;
-    date: string;
-    reviewName: string;
-    reviewEmail: string;
-}
+
 export interface Reviews {
     rating: number;
     comment : string;
