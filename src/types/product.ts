@@ -39,3 +39,9 @@ export interface s{
     skip: number;
     limit: number;
 }
+export interface ProductResponseffS{
+    products: Product[];
+    total: number;
+    skip: number;
+    limit: number;
+}
