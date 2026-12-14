@@ -45,3 +45,9 @@ export interface ProductResponseffS{
     skip: number;
     limit: number;
 }
+export interface PffSroductResponse{
+    products: Product[];
+    total: number;
+    skip: number;
+    limit: number;
+}
